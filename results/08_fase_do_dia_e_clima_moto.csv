@@ -1,0 +1,11 @@
+dimensao,categoria,ocorrencias,mortos,mortos_por_100_ocorrencias
+condicao_do_tempo,Garoa/Chuvisco,154,19,12.3
+condicao_do_tempo,Sol,671,41,6.1
+condicao_do_tempo,Céu Claro,6484,368,5.7
+condicao_do_tempo,Nublado,1482,83,5.6
+condicao_do_tempo,Chuva,419,23,5.5
+condicao_do_tempo,Não informado,144,3,2.1
+fase_do_dia,Amanhecer,314,34,10.8
+fase_do_dia,Plena Noite,2695,232,8.6
+fase_do_dia,Anoitecer,601,30,5.0
+fase_do_dia,Pleno dia,5801,245,4.2

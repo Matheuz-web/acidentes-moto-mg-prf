@@ -1,0 +1,12 @@
+grupo,pessoas,obitos,lesoes_graves,pct_obitos,pct_grave_ou_obito
+Pedestre,1198,303,500,25.3,67.0
+Bicicleta,530,57,168,10.8,42.5
+Moto (motocicleta + motoneta),11888,501,3181,4.2,31.0
+Micro-ônibus,699,26,91,3.7,16.7
+Caminhão,4525,170,465,3.8,14.0
+Automóvel,26529,720,2489,2.7,12.1
+Caminhão-trator,6637,213,527,3.2,11.1
+Caminhonete,6117,146,508,2.4,10.7
+Utilitário,892,15,76,1.7,10.2
+Camioneta,1743,38,137,2.2,10.0
+Ônibus,4965,89,318,1.8,8.2

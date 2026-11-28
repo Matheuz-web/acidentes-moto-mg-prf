@@ -1,0 +1,12 @@
+tipo_acidente,ocorrencias,mortos,mortos_por_100_ocorrencias
+Colisão frontal,412,142,34.5
+Colisão lateral sentido oposto,154,19,12.3
+Saída de leito carroçável,478,55,11.5
+Atropelamento de Pedestre,242,20,8.3
+Colisão com objeto,382,26,6.8
+Atropelamento de Animal,181,12,6.6
+Colisão traseira,1848,88,4.8
+Colisão transversal,1520,67,4.4
+Colisão lateral mesmo sentido,1426,44,3.1
+Tombamento,1780,52,2.9
+Queda de ocupante de veículo,887,16,1.8
