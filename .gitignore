@@ -1,0 +1,7 @@
+# Arquivos originais da PRF (baixe conforme data/raw/LEIAME.md)
+data/raw/*.zip
+data/raw/*.csv
+# Banco SQLite é reconstruído por src/preparar_dados.py
+data/processed/*.db
+__pycache__/
+.ipynb_checkpoints/
